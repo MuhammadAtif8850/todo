@@ -1,7 +1,11 @@
 .App {
   text-align: center;
 }
+*{
+  margin: 0;
+  padding: 0;
 
+}
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -36,3 +40,63 @@
     transform: rotate(360deg);
   }
 }
+
+
+
+form{
+  width: 1170px;
+  margin: 0 auto;
+display: flex;
+
+gap: 20px;
+}
+
+form input{
+flex-basis: 80%;
+height: 40px;
+}
+
+form button{
+  flex-basis: 20%;
+  background-color: black;
+  color: white;
+}
+h1{
+  text-align: center;
+  margin: 20px 0;
+}
+
+.outerDiv{
+  width: 1170px;
+  margin: 20px auto;
+  padding: 20px;
+ ;
+}
+
+ul{
+  list-style-type: none;
+  
+} 
+
+  .outerDiv ul li{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    position: relative;
+    font-size: 25px;
+    margin-bottom: 20px;
+  }
+
+  .outerDiv ul li span{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .completetodo{
+    text-decoration: line-through;
+    background-color: yellow!important;
+    color: red!important;
+  }
